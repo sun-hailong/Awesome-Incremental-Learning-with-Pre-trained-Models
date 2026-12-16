@@ -29,6 +29,9 @@ src="https://img.shields.io/github/stars/sun-hailong/Awesome-Incremental-Learnin
 
 ## 📑Papers
 
+### 2026
+- Survival is the Only Reward: Sustainable Self-Training Through Environment-Mediated Selection (**arXiv26**)[[paper](https://arxiv.org/abs/2601.12310)] [[code](https://github.com/EigenformAI/nsl-workbench)]
+
 ### 2023
 - Revisiting Class-Incremental Learning with Pre-Trained Models: Generalizability and Adaptivity are All You Need (**arXiv23**)[[paper](https://arxiv.org/abs/2303.07338)] [[code](https://github.com/zhoudw-zdw/RevisitingCIL)]
 - PromptFusion: Decoupling Stability and Plasticity for Continual Learning (**arXiv23**)[[paper](https://arxiv.org/abs/2303.07223)]
